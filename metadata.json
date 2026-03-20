@@ -1,0 +1,5 @@
+{
+  "name": "ParkBengaluru",
+  "description": "Real-time parking detection and availability app for Bengaluru.",
+  "requestFramePermissions": ["geolocation"]
+}
